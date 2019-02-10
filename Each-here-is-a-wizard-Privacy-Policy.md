@@ -4,10 +4,7 @@ This Privacy Policy is created by Developer Alyona Belkina and distributed with 
 
 GENERAL
 
-The application “Each here is a wizard” is a growing collection of author's tales. Fairy tales are
-designed for children between the ages of six and twelve. To begin reading a fairy
-tale, the parent must specify the name and gender of his/her child in the Profile or in the Settings
-menu.
+The application “Each here is a wizard” is an author's tale with tasks after chapters created by psychologist. Fairy tales are designed for children between the ages of six and twelve. To begin reading a fairytale, the parent must specify the name and gender of his/her child in the Profile or in the Settings menu.
 
 COLLECTION OF INFORMATION
 
@@ -17,7 +14,7 @@ We do not collect any personal information.
 
 AUTOMATICALLY COLLECTED INFORMATION
 
-In addition, the Application may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system, the type of mobile Internet browsers you use, and information about the way you use the Application. This Application does not collect precise information about the location of your mobile device. 
+In addition, the App. may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system. This App. does not collect precise information about the location of your mobile device. 
 
 ADVERTISING
 
