@@ -14,7 +14,7 @@ We do not collect any personal information.
 
 AUTOMATICALLY COLLECTED INFORMATION
 
-In addition, the App. may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system. This App. does not collect precise information about the location of your mobile device. 
+In addition, the application may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system. This application does not collect precise information about the location of your mobile device. 
 
 ADVERTISING
 
@@ -22,7 +22,7 @@ The “Each here is a wizard” app is completely free of ads.
 
 CHANGES
 
-Developer of this app. Alyona Belkina may update this information from time to time. We recommend you periodically check this document to be aware of the changes.
+Developer of this application Alyona Belkina may update this information from time to time. We recommend you periodically check this document to be aware of the changes.
 
 CONTACT
 
